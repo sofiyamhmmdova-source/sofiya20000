@@ -1,0 +1,56 @@
+.project-managment{
+    background-color: white;
+    height: 760px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-managment h2 , .project-managment p{
+   font-size: #212529;
+    z-index: 2;
+    position: relative;
+    gap: 12px;
+}
+
+.element{
+    position: absolute;
+  bottom: -15px;
+  z-index: 1;
+  position: relative;
+}
+
+.text-block{
+    position: relative;
+}
+
+.heading{
+    position: relative;
+}
+
+.project-managment .container{
+    display: flex;
+    align-items: center;
+}
+
+.project-managment .text-block{
+    max-width: 673px;
+}
+
+.img-block{
+    width: 748px;
+    height: 547px;
+    background-color: skyblue;
+}
+
+.blue-btn{
+    height: 60px;
+    width: 227px;
+    font-size: 18px;
+    background-color: #4f9cf9;
+    color:white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    color: white;
+}
